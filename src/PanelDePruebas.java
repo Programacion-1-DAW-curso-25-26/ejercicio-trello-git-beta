@@ -15,7 +15,11 @@ public class PanelDePruebas {
     }
 
     public static void probarContador() {
-        // TODO: probar incrementar, decrementar, reset
+        Contador c = new Contador();
+        c.incrementar();
+        c.incrementar();
+        c.decrementar();
+        System.out.println(c.mostrar());
     }
 
     public static void probarMensaje() {
