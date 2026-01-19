@@ -10,11 +10,17 @@ public class Temperatura {
 
     public double convertirACelsius() {
         // TODO: implementar conversión si la unidad es F
-        return 0;
+        if(unidad.equals("F")){
+            valor = (valor-32)/1.8;
+        }
+        return valor;
     }
 
     public double convertirAFahrenheit() {
         // TODO: implementar conversión si la unidad es C
+        if(unidad.equals("C")){
+            valor = (valor*1.8)+32;
+        }
         return 0;
     }
 
