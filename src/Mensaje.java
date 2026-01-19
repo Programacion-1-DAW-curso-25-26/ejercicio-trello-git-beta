@@ -3,22 +3,22 @@ public class Mensaje {
     private String texto;
 
     public Mensaje(String texto) {
+        if (texto == null) {
+            System.out.println("[ÇERROR] El mensaje no se ha guardado, no puede ser nulo.");
+        }
         this.texto = texto;
     }
 
     public int contarPalabras() {
-        // TODO: contar palabras separadas por espacios
-        return 0;
+        return texto.trim().split("\\s+").length;
     }
 
     public String aMayusculas() {
-        // TODO: devolver texto en mayúsculas
-        return "";
+        return texto = texto.toUpperCase();
     }
 
     public String aMinusculas() {
-        // TODO: devolver texto en minúsculas
-        return "";
+        return texto = texto.toLowerCase();
     }
 
     public String mostrar() {
